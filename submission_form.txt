@@ -1,0 +1,6 @@
+Name: Kirubhashini FG
+Roll No: 727823TUCY022
+Project Name: Shodan Automation Tool
+Category: Cybersecurity
+Tools Used: Python, Shodan API
+Summary: Automates reconnaissance using Shodan search queries
